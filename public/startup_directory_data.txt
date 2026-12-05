@@ -385,16 +385,6 @@ BATCH 5
 }
 
 {
-  name: 'Leasee',
-  tagline: 'Student-to-student subleasing for short-term flexible leases',
-  description: 'Platform for student-to-student subleasing specifically built for student apartments and short-term, flexible leases.',
-  batch: 'Batch 5',
-  website: 'http://joinleasee.com/',
-  stage: 'MVP',
-  founders: ['Sanjana Satagopan']
-}
-
-{
   name: 'nomad',
   tagline: 'One stop shop for travel social media',
   description: 'nomad is the one stop shop for travel social media — a platform where people can visually log their travels, connect with friends, and find real travel content itineraries all in one place.',
