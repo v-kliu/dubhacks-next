@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Briefcase, Linkedin } from 'lucide-react';
+import { ArrowUpRight, Briefcase, Globe, Linkedin } from 'lucide-react';
 
 interface Member {
   name: string;
@@ -8,6 +8,7 @@ interface Member {
   batch: string;
   role?: string;
   linkedin?: string;
+  website?: string;
   projectLink?: string;
   currentOccupation?: string;
 }
@@ -55,6 +56,7 @@ const FounderDirectory: React.FC = () => {
           company: companyRaw && companyRaw !== 'N/A' ? companyRaw : undefined,
           role: entry.match(/role:\s*['"]([^'"]+)['"]/)?.[1],
           linkedin: entry.match(/linkedin:\s*['"]([^'"]+)['"]/)?.[1],
+          website: entry.match(/website:\s*['"]([^'"]+)['"]/)?.[1],
           projectLink: entry.match(/projectLink:\s*['"]([^'"]+)['"]/)?.[1],
           currentOccupation: occupationRaw && occupationRaw !== 'N/A' ? occupationRaw : undefined,
         });
@@ -160,16 +162,31 @@ const FounderDirectory: React.FC = () => {
                         <h3 className="text-sm font-semibold text-neutral-900 leading-snug">
                           {member.name}
                         </h3>
-                        {member.linkedin && (
-                          <a
-                            href={member.linkedin}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="flex-shrink-0 w-5 h-5 rounded flex items-center justify-center transition-opacity hover:opacity-80"
-                            style={{ backgroundColor: '#0A66C2' }}
-                          >
-                            <Linkedin size={12} strokeWidth={1.5} className="text-white" />
-                          </a>
+                        {(member.website || member.linkedin) && (
+                          <div className="flex flex-shrink-0 items-center gap-1">
+                            {member.website && (
+                              <a
+                                href={member.website}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={`${member.name}'s website`}
+                                className="w-5 h-5 rounded flex items-center justify-center bg-neutral-800 transition-opacity hover:opacity-80"
+                              >
+                                <Globe size={12} strokeWidth={1.5} className="text-white" />
+                              </a>
+                            )}
+                            {member.linkedin && (
+                              <a
+                                href={member.linkedin}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="flex-shrink-0 w-5 h-5 rounded flex items-center justify-center transition-opacity hover:opacity-80"
+                                style={{ backgroundColor: '#0A66C2' }}
+                              >
+                                <Linkedin size={12} strokeWidth={1.5} className="text-white" />
+                              </a>
+                            )}
+                          </div>
                         )}
                       </div>
 
