@@ -105,6 +105,15 @@ BATCH 2
 }
 
 {
+  name: 'Greenfield',
+  tagline: 'Thoughtful software for people and agents',
+  description: 'An alumni company building a family of tools for working with AI agents. Its flagship product, Pane (runpane.com), is an open-source manager for AI coding agents that students are welcome to use or contribute to.',
+  batch: 'Batch 2',
+  website: 'https://greenfield.to',
+  founders: ['Parsa Khazaeepoul']
+}
+
+{
   name: 'Matchbox',
   tagline: 'Connect with like-minded developers to build projects together',
   description: 'A platform for developers to connect with like-minded individuals and teams to work on projects with.',
