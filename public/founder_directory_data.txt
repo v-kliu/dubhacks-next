@@ -391,7 +391,7 @@ BATCH 2
   name: 'Parsa Khazaeepoul',
   batch: 'Batch 2',
   company: 'Aristotle',
-  currentOccupation: 'Co-founder @ Greenfield, maker of Pane',
+  currentOccupation: 'Co-founder @ Greenfield (maker of Pane) · Co-founder & CGO @ BloomText',
   linkedin: 'https://www.linkedin.com/in/parsas',
   website: 'https://www.kparsa.com'
 }
